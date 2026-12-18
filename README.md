@@ -33,6 +33,19 @@ A terminal animation of falling cherry blossom petals for macOS and Linux. Press
    source ~/.zshrc  # or ~/.bashrc
    ```
 
+## Snow and word rain
+
+Run either theme from the checkout with Python 3.8 or newer in a UTF-8 terminal.
+
+```sh
+python3 themes.py snow
+python3 themes.py words
+```
+
+Snowflakes drift as they fall. Word rain uses English, Japanese, Russian and German. The colors identify each language. Both themes adjust to terminal resizing and return to the previous screen on a keypress. For a startup theme, copy `themes.py` alongside `cherry_blossom.py` and use `python3 ~/themes.py snow` or `python3 ~/themes.py words` in the shell block above.
+
+Run `python3 -B -m unittest -v` to check all three animations in a pseudo-terminal.
+
 ## Configuration
 
 Adjust settings directly in `~/cherry_blossom.py`:
